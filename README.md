@@ -1,5 +1,6 @@
 <h1 align="center">BTReport</h1>
 <p align="center">
+    <a href="https://juampabloheras.github.io/BTReport/">Project Page</a> |
     <a href="https://proceedings.mlr.press/v315/heras-rivera26a.html">Paper</a> |
     <!-- <a href="https://arxiv.org/abs/2602.16006">arXiv</a> | -->
     <a href="#bibtex">BibTeX</a> |
